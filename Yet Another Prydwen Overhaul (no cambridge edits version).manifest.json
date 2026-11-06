@@ -1,0 +1,9 @@
+{
+"version":1,
+"packages":[
+{"kind":"installationFile","name":"Yet Another Prydwen Overhaul - No Cambridge Police Edits-38156-1-0a-1564279895.7z","packageVersion":"1.0.0.0a","size":7094349,"hash":"jBkCCXNRSeU=","host":{"nexus":{"game":"fallout4","mod":38156,"file":163018}}}
+],
+"files":{
+"PrydwenOverhaul2 - Main.ba2":"EiEC4FQKqWw="
+}
+}

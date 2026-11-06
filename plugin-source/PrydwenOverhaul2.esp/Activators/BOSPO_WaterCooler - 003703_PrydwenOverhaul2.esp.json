@@ -1,0 +1,62 @@
+{
+  "FormKey": "003703:PrydwenOverhaul2.esp",
+  "VersionControl": 9816,
+  "EditorID": "BOSPO_WaterCooler",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "drinkFromFountainScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundFemale"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "drinkingSound",
+            "Object": "0B24A2:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "spellOnDrink",
+            "Object": "0B1ECD:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "chockingSoundMale",
+            "Object": "0B24A5:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FountainStart",
+            "Object": "0B24A3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundMale",
+            "Object": "0B24A4:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-14, -18, 0",
+    "Second": "14, 18, 120"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Water Cooler"
+  },
+  "Model": {
+    "File": "SetDressing\\WaterCooler\\WaterCooler01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "WaterType": "0C8975:Fallout4.esm",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Drink"
+  },
+  "Flags": []
+}

@@ -1,0 +1,89 @@
+{
+  "FormKey": "05691A:Fallout4.esm",
+  "MajorRecordFlagsRaw": 65536,
+  "VersionControl": 9817,
+  "EditorID": "BoSVertibirdGrenadeSmoke",
+  "Fallout4MajorRecordFlags": [
+    "0x10000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "BoSVertibirdSmokeGrenadeScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFTNoLandingMessage",
+            "Object": "23CBF4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFTInProgressMessage",
+            "Object": "24973B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFT",
+            "Object": "05691C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BoSVertibirdGrenadeKW",
+            "Object": "05691B:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFTDispatchMessage",
+            "Object": "24973A:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BoSFastTravelCanUse",
+            "Object": "056920:Fallout4.esm"
+          }
+        ]
+      },
+      {
+        "Name": "FXDeleteSelfAfterGameTimer",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "fSecondsUntilDelete",
+            "Data": 0.8
+          }
+        ]
+      },
+      {
+        "Name": "VFTFromPrydwen:_SetGlobalOnInit",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFT",
+            "Object": "05691C:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "GlobalToSet",
+            "Object": "006ACC:PrydwenOverhaul2.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "NumToSetGlobalTo"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-28, -2, 6",
+    "Second": "0, 2, 7"
+  },
+  "Model": {
+    "File": "Weapons\\Flare\\BoSVertibirdGrenadeSmoke.nif",
+    "Data": "0x0400000007000000000000000500000000000000C32A6A9364647300BE643C4CBD95063A64647300BE643C4CFDC36DD96464730038973CEAF673E60264647300582C5533C5442EF46464730038973CEAA6A09D25646473007801BBA0B8EC307B646473001CDB88C5"
+  },
+  "OnLocalMap": true,
+  "MajorFlags": [
+    "RandomAnimStart"
+  ]
+}

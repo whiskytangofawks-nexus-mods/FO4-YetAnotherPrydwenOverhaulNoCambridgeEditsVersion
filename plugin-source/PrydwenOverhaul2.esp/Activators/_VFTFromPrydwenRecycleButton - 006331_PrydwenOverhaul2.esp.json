@@ -1,0 +1,49 @@
+{
+  "FormKey": "006331:PrydwenOverhaul2.esp",
+  "MajorRecordFlagsRaw": 67108864,
+  "VersionControl": 9832,
+  "EditorID": "_VFTFromPrydwenRecycleButton",
+  "Fallout4MajorRecordFlags": [
+    "0x4000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "Default1StateActivator",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFTRecycleArm",
+            "Object": "00F819:PrydwenOverhaul2.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptStringProperty",
+            "Name": "Anim",
+            "Data": "stage2"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-16, -15, 98",
+    "Second": "14, 16, 122"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Recycle Landing Arm"
+  },
+  "Model": {
+    "File": "Interiors\\RedRocket\\RedR_ButtonBox.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "ActivateTextOverride": {
+    "TargetLanguage": "English",
+    "Value": "Push"
+  },
+  "Flags": [],
+  "MajorFlags": [
+    "NavMeshGenerationFilter"
+  ]
+}

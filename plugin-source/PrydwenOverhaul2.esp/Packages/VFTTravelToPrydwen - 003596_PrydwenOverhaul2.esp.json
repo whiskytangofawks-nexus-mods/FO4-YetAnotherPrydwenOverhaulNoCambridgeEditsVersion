@@ -1,0 +1,127 @@
+{
+  "FormKey": "003596:PrydwenOverhaul2.esp",
+  "VersionControl": 9817,
+  "EditorID": "VFTTravelToPrydwen",
+  "Flags": [
+    "PreferredSpeed",
+    "IgnoreCombat",
+    "NoCombatAlert"
+  ],
+  "Type": "Package",
+  "PreferredSpeed": "Jog",
+  "Unknown": 46,
+  "InterruptFlags": [
+    "0x800",
+    "0x1000",
+    "0x2000",
+    "0x4000",
+    "0x8000",
+    "0x10000",
+    "0x20000",
+    "0x40000",
+    "0x80000",
+    "0x100000",
+    "0x200000",
+    "0x400000",
+    "0x800000",
+    "0x1000000",
+    "0x2000000",
+    "0x4000000",
+    "0x8000000",
+    "0x10000000",
+    "0x20000000",
+    "0x40000000",
+    "0x80000000",
+    "0x0"
+  ],
+  "ScheduleDayOfWeek": "Any",
+  "ScheduleHour": -1,
+  "ScheduleMinute": -1,
+  "Unknown3": "0x000000",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x71FAAA",
+      "ComparisonValue": 1.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "006ACC:PrydwenOverhaul2.esp",
+        "ParameterOneNumber": 16804556
+      }
+    }
+  ],
+  "OwnerQuest": "05691C:Fallout4.esm",
+  "PackageTemplate": "003896:Fallout4.esm",
+  "DataInputVersion": 3,
+  "Data": [
+    {
+      "Key": 0,
+      "Value": {
+        "MutagenObjectType": "PackageDataTarget",
+        "Type": "SingleRef",
+        "Target": {
+          "MutagenObjectType": "PackageTargetSpecificReference",
+          "Reference": "141DFF:Fallout4.esm"
+        }
+      }
+    },
+    {
+      "Key": 1,
+      "Value": {
+        "MutagenObjectType": "PackageDataFloat"
+      }
+    },
+    {
+      "Key": 2,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 4,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 6,
+      "Value": {
+        "MutagenObjectType": "PackageDataTarget",
+        "Target": {
+          "MutagenObjectType": "PackageTargetObjectType",
+          "Type": "Food"
+        }
+      }
+    },
+    {
+      "Key": 8,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool",
+        "Data": true
+      }
+    }
+  ],
+  "XnamMarker": "0x09",
+  "OnBegin": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnEnd": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnChange": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  }
+}

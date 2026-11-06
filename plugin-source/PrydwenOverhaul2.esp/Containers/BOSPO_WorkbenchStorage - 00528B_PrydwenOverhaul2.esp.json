@@ -1,0 +1,26 @@
+{
+  "FormKey": "00528B:PrydwenOverhaul2.esp",
+  "VersionControl": 9812,
+  "EditorID": "BOSPO_WorkbenchStorage",
+  "ObjectBounds": {
+    "First": "-45, -28, 0",
+    "Second": "45, 26, 54"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Prydwen Workbench"
+  },
+  "Model": {
+    "File": "SetDressing\\SteamerTrunk\\SteamerTrunk.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Flags": [
+    "AllowSoundsWhenAnimation"
+  ],
+  "Keywords": [
+    "184462:Fallout4.esm"
+  ],
+  "OpenSound": "085929:Fallout4.esm",
+  "CloseSound": "08592A:Fallout4.esm",
+  "TakeAllSound": "093F13:Fallout4.esm"
+}

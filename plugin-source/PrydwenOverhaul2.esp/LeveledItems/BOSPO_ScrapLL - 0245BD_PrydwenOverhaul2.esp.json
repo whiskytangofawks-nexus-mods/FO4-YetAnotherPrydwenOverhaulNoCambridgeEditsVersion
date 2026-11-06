@@ -1,0 +1,25 @@
+{
+  "FormKey": "0245BD:PrydwenOverhaul2.esp",
+  "VersionControl": 9814,
+  "EditorID": "BOSPO_ScrapLL",
+  "MaxCount": 0,
+  "Flags": [
+    "UseAll"
+  ],
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "0CFD8A:Fallout4.esm",
+        "Count": 1
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "21BF68:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ]
+}

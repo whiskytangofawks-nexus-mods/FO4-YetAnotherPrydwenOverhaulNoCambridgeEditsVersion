@@ -1,0 +1,122 @@
+{
+  "FormKey": "008934:PrydwenOverhaul2.esp",
+  "VersionControl": 9817,
+  "EditorID": "VFTTravelToCambridgePoliceStation",
+  "Flags": [
+    "PreferredSpeed",
+    "IgnoreCombat",
+    "NoCombatAlert"
+  ],
+  "Type": "Package",
+  "PreferredSpeed": "Run",
+  "Unknown": 239,
+  "ScheduleDayOfWeek": "Any",
+  "ScheduleHour": -1,
+  "ScheduleMinute": -1,
+  "Unknown3": "0x000000",
+  "Conditions": [
+    {
+      "MutagenObjectType": "ConditionFloat",
+      "Unknown1": "0x71FAAA",
+      "ComparisonValue": 2.0,
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetGlobalValue",
+        "ParameterOneRecord": "006ACC:PrydwenOverhaul2.esp",
+        "ParameterOneNumber": 16804556
+      }
+    }
+  ],
+  "OwnerQuest": "05691C:Fallout4.esm",
+  "PackageTemplate": "183EA9:Fallout4.esm",
+  "DataInputVersion": 4,
+  "Data": [
+    {
+      "Key": 1,
+      "Value": {
+        "MutagenObjectType": "PackageDataLocation",
+        "Location": {
+          "Target": {
+            "MutagenObjectType": "LocationTarget",
+            "Link": "121F32:Fallout4.esm"
+          },
+          "Radius": 512
+        }
+      }
+    },
+    {
+      "Key": 14,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool",
+        "Data": true
+      }
+    },
+    {
+      "Key": 3,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 5,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 7,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 9,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool",
+        "Data": true
+      }
+    },
+    {
+      "Key": 10,
+      "Value": {
+        "MutagenObjectType": "PackageDataFloat",
+        "Data": 500.0
+      }
+    },
+    {
+      "Key": 12,
+      "Value": {
+        "MutagenObjectType": "PackageDataLocation",
+        "Location": {
+          "Target": {
+            "MutagenObjectType": "LocationFallback",
+            "Type": "NearSelf"
+          },
+          "Radius": 500
+        }
+      }
+    }
+  ],
+  "XnamMarker": "0x0F",
+  "OnBegin": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnEnd": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnChange": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  }
+}

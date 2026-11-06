@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/.gitattributes
+!/build.json
+!/plugin-source/
+!/plugin-source/**
+!/Yet\ Another\ Prydwen\ Overhaul\ (no\ cambridge\ edits\ version).manifest.json
+/PrydwenOverhaul2\ -\ Main.ba2

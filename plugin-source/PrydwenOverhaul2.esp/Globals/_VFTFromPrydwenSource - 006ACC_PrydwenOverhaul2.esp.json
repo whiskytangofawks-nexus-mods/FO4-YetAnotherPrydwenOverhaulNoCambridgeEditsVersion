@@ -1,0 +1,6 @@
+{
+  "FormKey": "006ACC:PrydwenOverhaul2.esp",
+  "Malformed": [
+    "GLOB 01006ACC (_VFTFromPrydwenSource) — glob-fnam-not-a-type-letter, repairable (drops 7 bytes): FNAM is 0x00; vanilla writes s, l, f or no FNAM"
+  ]
+}

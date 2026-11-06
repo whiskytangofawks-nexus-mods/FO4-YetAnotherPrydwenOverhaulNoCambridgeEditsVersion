@@ -1,0 +1,29 @@
+{
+  "FormKey": "00B915:PrydwenOverhaul2.esp",
+  "VersionControl": 9855,
+  "EditorID": "BOSPO_CropsLL",
+  "MaxCount": 0,
+  "Entries": [
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "067396:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "21C989:Fallout4.esm",
+        "Count": 3
+      }
+    },
+    {
+      "Data": {
+        "Level": 1,
+        "Reference": "07579E:Fallout4.esm",
+        "Count": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "FormKey": "0044CA:PrydwenOverhaul2.esp",
+  "VersionControl": 9817,
+  "EditorID": "VFTTravelExtension",
+  "Flags": [
+    "PreferredSpeed",
+    "IgnoreCombat",
+    "NoCombatAlert"
+  ],
+  "Type": "Package",
+  "PreferredSpeed": "Run",
+  "Unknown": 239,
+  "InterruptFlags": [
+    "0x800",
+    "0x1000",
+    "0x2000",
+    "0x4000",
+    "0x8000",
+    "0x10000",
+    "0x20000",
+    "0x40000",
+    "0x80000",
+    "0x100000",
+    "0x200000",
+    "0x400000",
+    "0x800000",
+    "0x1000000",
+    "0x2000000",
+    "0x4000000",
+    "0x8000000",
+    "0x10000000",
+    "0x20000000",
+    "0x40000000",
+    "0x80000000",
+    "0x0"
+  ],
+  "ScheduleDayOfWeek": "Any",
+  "ScheduleHour": -1,
+  "ScheduleMinute": -1,
+  "Unknown3": "0x000000",
+  "OwnerQuest": "05691C:Fallout4.esm",
+  "PackageTemplate": "1A32D6:Fallout4.esm",
+  "DataInputVersion": 2,
+  "Data": [
+    {
+      "Key": 10,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool"
+      }
+    },
+    {
+      "Key": 11,
+      "Value": {
+        "MutagenObjectType": "PackageDataFloat",
+        "Data": 45.0
+      }
+    }
+  ],
+  "XnamMarker": "0x0C",
+  "OnBegin": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnEnd": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  },
+  "OnChange": {
+    "Topics": [
+      {
+        "MutagenObjectType": "TopicReference"
+      }
+    ]
+  }
+}

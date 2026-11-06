@@ -1,0 +1,44 @@
+{
+  "FormKey": "00B914:PrydwenOverhaul2.esp",
+  "MajorRecordFlagsRaw": 134217728,
+  "VersionControl": 9813,
+  "EditorID": "BOSPO_FridgeReward",
+  "Fallout4MajorRecordFlags": [
+    "0x8000000"
+  ],
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "BOSPORespawnContainer"
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-36, -44, 1",
+    "Second": "38, 32, 134"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Refrigerator"
+  },
+  "Model": {
+    "File": "SetDressing\\Building\\RefrigeratorBroken01.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "Items": [
+    {
+      "Item": {
+        "Item": "00B915:PrydwenOverhaul2.esp",
+        "Count": 1
+      }
+    }
+  ],
+  "Flags": [
+    "Respawns"
+  ],
+  "OpenSound": "03B336:Fallout4.esm",
+  "CloseSound": "03B337:Fallout4.esm",
+  "MajorFlags": [
+    "NavMeshGenerationBoundingBox"
+  ]
+}

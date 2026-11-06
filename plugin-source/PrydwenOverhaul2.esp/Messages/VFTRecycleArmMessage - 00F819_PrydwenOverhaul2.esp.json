@@ -1,0 +1,10 @@
+{
+  "FormKey": "00F819:PrydwenOverhaul2.esp",
+  "VersionControl": 9832,
+  "EditorID": "VFTRecycleArmMessage",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": "Landing arm recycled. Board the Vertibird."
+  },
+  "DisplayTime": 2
+}
