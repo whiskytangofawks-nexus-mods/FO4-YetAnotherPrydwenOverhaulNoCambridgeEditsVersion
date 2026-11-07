@@ -66798,24 +66798,24 @@
     {
       "MutagenObjectType": "PlacedObject",
       "FormKey": "1C35B1:Fallout4.esm",
-      "IsDeleted": true,
-      "MajorRecordFlagsRaw": 32,
-      "VersionControl": 9848,
-      "Version2": 1,
+      "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [
-        "Deleted"
-      ]
+        "InitiallyDisabled"
+      ],
+      "Base": "17FE2C:Fallout4.esm",
+      "Position": "-352, 3584, -30000",
+      "Rotation": "0, -0, 4.712389"
     },
     {
       "MutagenObjectType": "PlacedObject",
       "FormKey": "1C35B0:Fallout4.esm",
-      "IsDeleted": true,
-      "MajorRecordFlagsRaw": 32,
-      "VersionControl": 9848,
-      "Version2": 1,
+      "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [
-        "Deleted"
-      ]
+        "InitiallyDisabled"
+      ],
+      "Base": "17FE2C:Fallout4.esm",
+      "Position": "2.089851, 32.86169, -30000",
+      "Rotation": "0, -0, 3.1415927"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -75717,13 +75717,16 @@
     {
       "MutagenObjectType": "PlacedObject",
       "FormKey": "14EB1E:Fallout4.esm",
-      "IsDeleted": true,
-      "MajorRecordFlagsRaw": 32,
-      "VersionControl": 9838,
-      "Version2": 1,
+      "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [
-        "Deleted"
-      ]
+        "InitiallyDisabled"
+      ],
+      "Base": "0E210E:Fallout4.esm",
+      "Ownership": {
+        "Owner": "1479C1:Fallout4.esm"
+      },
+      "Position": "171.96048, 474.47968, -30000",
+      "Rotation": "0, -0, 4.683189"
     },
     {
       "MutagenObjectType": "PlacedObject",
