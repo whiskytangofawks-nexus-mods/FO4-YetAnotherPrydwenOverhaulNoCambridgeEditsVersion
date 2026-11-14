@@ -3751,9 +3751,6 @@
       "CombinedMesh": 168511795
     },
     {
-      "Reference": "007BFB:PrydwenOverhaul2.esp"
-    },
-    {
       "Reference": "013559:PrydwenOverhaul2.esp",
       "CombinedMesh": 249930930
     },
@@ -15239,10 +15236,6 @@
     {
       "Reference": "18BB10:Fallout4.esm",
       "CombinedMesh": 96971123
-    },
-    {
-      "Reference": "007BFC:PrydwenOverhaul2.esp",
-      "CombinedMesh": 632904464
     },
     {
       "Reference": "0720F7:Fallout4.esm",
