@@ -9,7 +9,22 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "FountainStart",
+            "Object": "0B24A3:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "ahhhSoundFemale"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "ahhhSoundMale",
+            "Object": "0B24A4:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "chockingSoundMale",
+            "Object": "0B24A5:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -20,21 +35,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "spellOnDrink",
             "Object": "0B1ECD:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "chockingSoundMale",
-            "Object": "0B24A5:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "FountainStart",
-            "Object": "0B24A3:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "ahhhSoundMale",
-            "Object": "0B24A4:Fallout4.esm"
           }
         ]
       }

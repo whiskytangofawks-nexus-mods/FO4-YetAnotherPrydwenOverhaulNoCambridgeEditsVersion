@@ -16,7 +16,6 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
-      "Unknown1": "0x71FAAA",
       "Data": {
         "MutagenObjectType": "FunctionConditionData",
         "Function": "GetGlobalValue",
@@ -41,13 +40,6 @@
           },
           "Radius": 512
         }
-      }
-    },
-    {
-      "Key": 14,
-      "Value": {
-        "MutagenObjectType": "PackageDataBool",
-        "Data": true
       }
     },
     {
@@ -93,6 +85,13 @@
           },
           "Radius": 500
         }
+      }
+    },
+    {
+      "Key": 14,
+      "Value": {
+        "MutagenObjectType": "PackageDataBool",
+        "Data": true
       }
     }
   ],

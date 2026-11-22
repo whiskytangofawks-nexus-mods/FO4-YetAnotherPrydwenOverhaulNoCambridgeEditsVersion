@@ -12,14 +12,14 @@
         "Name": "Default1StateActivator",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "VFTRecycleArm",
-            "Object": "00F819:PrydwenOverhaul2.esp"
-          },
-          {
             "MutagenObjectType": "ScriptStringProperty",
             "Name": "Anim",
             "Data": "stage2"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFTRecycleArm",
+            "Object": "00F819:PrydwenOverhaul2.esp"
           }
         ]
       }

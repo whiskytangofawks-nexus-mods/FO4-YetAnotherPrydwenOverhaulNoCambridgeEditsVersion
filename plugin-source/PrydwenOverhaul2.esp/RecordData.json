@@ -1,0 +1,26 @@
+{
+  "ModKey": "PrydwenOverhaul2.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "Takarazuka",
+    "Description": "An overhaul of the Prydwen and Cambridge Police Station to make them better fit in-game lore and concept art.",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      }
+    ],
+    "TransientTypes": [
+      {
+        "FormType": 126,
+        "Links": [
+          "05A5F9:Fallout4.esm"
+        ]
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

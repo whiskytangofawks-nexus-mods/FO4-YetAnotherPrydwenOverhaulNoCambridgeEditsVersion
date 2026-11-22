@@ -1,0 +1,526 @@
+{
+  "FormKey": "05A5F9:Fallout4.esm",
+  "VersionControl": 9817,
+  "EditorID": "VFTScene",
+  "VirtualMachineAdapter": {
+    "ScriptFragments": {
+      "Script": {
+        "Name": "Fragments:Scenes:SF_VFTScene_0005A5F9",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VFT",
+            "Object": "05691C:Fallout4.esm"
+          }
+        ]
+      },
+      "PhaseFragments": [
+        {
+          "Flags": [
+            "OnCompletion"
+          ],
+          "Index": 7,
+          "Unknown": 16777216,
+          "ScriptName": "Fragments:Scenes:SF_VFTScene_0005A5F9",
+          "FragmentName": "Fragment_Phase_08_End"
+        },
+        {
+          "Flags": [
+            "OnCompletion"
+          ],
+          "Index": 3,
+          "Unknown": 16777216,
+          "ScriptName": "Fragments:Scenes:SF_VFTScene_0005A5F9",
+          "FragmentName": "Fragment_Phase_04_End"
+        }
+      ]
+    }
+  },
+  "Flags": [
+    "BeginOnQuestStart",
+    "ShowAllText"
+  ],
+  "Phases": [
+    {
+      "Name": "",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "IsSceneActionComplete",
+            "ParameterOneRecord": "05A5F9:Fallout4.esm",
+            "ParameterOneNumber": 370169,
+            "ParameterTwoRecord": "000009:Fallout4.esm",
+            "ParameterTwoNumber": 9
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThan",
+          "Flags": [
+            "OR",
+            "ParametersUseAliases"
+          ],
+          "ComparisonValue": 8000.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetDistance",
+            "ParameterOneRecord": "000001:Fallout4.esm",
+            "ParameterOneNumber": 1
+          }
+        }
+      ],
+      "EditorWidth": 450
+    },
+    {
+      "Name": "Orbit in combat for a bit",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsInCombat",
+            "ParameterOneRecord": "000001:Fallout4.esm",
+            "ParameterOneNumber": 1
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsSceneActionComplete",
+            "ParameterOneRecord": "05A5F9:Fallout4.esm",
+            "ParameterOneNumber": 370169,
+            "ParameterTwoRecord": "000006:Fallout4.esm",
+            "ParameterTwoNumber": 6
+          }
+        }
+      ],
+      "EditorWidth": 450
+    },
+    {
+      "Name": "Vertibird landed",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 5.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        }
+      ],
+      "EditorWidth": 450,
+      "PhaseSetParentQuestStage": {
+        "OnBegin": -1,
+        "OnEnd": 25
+      }
+    },
+    {
+      "Name": "Player Boards and Companions Snap In",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsPlayerRiding"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "NotEqualTo",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "NotEqualTo",
+          "ComparisonValue": 2.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "NotEqualTo",
+          "ComparisonValue": 3.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "NotEqualTo",
+          "ComparisonValue": 4.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        }
+      ],
+      "EditorWidth": 250
+    },
+    {
+      "Name": "Waiting for Player to select fast travel in Pipboy",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "GreaterThanOrEqualTo",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "CompareOperator": "LessThanOrEqualTo",
+          "ComparisonValue": 4.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        }
+      ],
+      "EditorWidth": 250,
+      "PhaseSetParentQuestStage": {
+        "OnBegin": -1,
+        "OnEnd": 40
+      }
+    },
+    {
+      "Name": "",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 4.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 5.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        }
+      ],
+      "EditorWidth": 450,
+      "PhaseSetParentQuestStage": {
+        "OnBegin": -1,
+        "OnEnd": 50
+      }
+    },
+    {
+      "Name": "",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 5.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "GetFlyingState"
+          }
+        }
+      ],
+      "EditorWidth": 250,
+      "PhaseSetParentQuestStage": {
+        "OnBegin": -1,
+        "OnEnd": 60
+      }
+    },
+    {
+      "Name": "",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsPlayerRiding"
+          }
+        }
+      ],
+      "EditorWidth": 250
+    },
+    {
+      "Name": "Wait for dismounting",
+      "EditorWidth": 350
+    },
+    {
+      "Name": "",
+      "CompletionConditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsInCombat",
+            "ParameterOneRecord": "000001:Fallout4.esm",
+            "ParameterOneNumber": 1
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Flags": [
+            "OR"
+          ],
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "RunOnType": "QuestAlias",
+            "Unknown3": 6,
+            "Function": "IsSceneActionComplete",
+            "ParameterOneRecord": "05A5F9:Fallout4.esm",
+            "ParameterOneNumber": 370169,
+            "ParameterTwoRecord": "000007:Fallout4.esm",
+            "ParameterTwoNumber": 7
+          }
+        }
+      ],
+      "EditorWidth": 450
+    }
+  ],
+  "Actors": [
+    {
+      "ID": 6,
+      "BehaviorFlags": [
+        "DeathEnd"
+      ]
+    }
+  ],
+  "Actions": [
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Package"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 1,
+      "Flags": [
+        "IgnoreForCompletion"
+      ],
+      "StartPhase": 2,
+      "EndPhase": 4,
+      "Packages": [
+        "05A5FD:Fallout4.esm",
+        "003596:PrydwenOverhaul2.esp",
+        "008934:PrydwenOverhaul2.esp"
+      ]
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Timer"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 4,
+      "StartPhase": 8,
+      "EndPhase": 8,
+      "TimerMaxSeconds": 5.0
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Package"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 5,
+      "Flags": [
+        "IgnoreForCompletion"
+      ],
+      "StartPhase": 1,
+      "EndPhase": 1,
+      "Packages": [
+        "1B5F2B:Fallout4.esm"
+      ]
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Timer"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 6,
+      "StartPhase": 1,
+      "EndPhase": 1,
+      "TimerMaxSeconds": 30.0,
+      "TimerMinSeconds": 20.0
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Timer"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 7,
+      "StartPhase": 9,
+      "EndPhase": 9,
+      "TimerMaxSeconds": 40.0,
+      "TimerMinSeconds": 20.0
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Package"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 8,
+      "Flags": [
+        "IgnoreForCompletion"
+      ],
+      "StartPhase": 9,
+      "EndPhase": 9,
+      "Packages": [
+        "1B5F2A:Fallout4.esm"
+      ]
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Package"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 9,
+      "StartPhase": 0,
+      "EndPhase": 0,
+      "Packages": [
+        "05A5FA:Fallout4.esm"
+      ]
+    },
+    {
+      "Type": {
+        "MutagenObjectType": "SceneActionTypicalType",
+        "Type": "Package"
+      },
+      "Name": "",
+      "AliasID": 6,
+      "Index": 10,
+      "Flags": [
+        "IgnoreForCompletion"
+      ],
+      "StartPhase": 5,
+      "EndPhase": 8,
+      "Packages": [
+        "0044CA:PrydwenOverhaul2.esp"
+      ]
+    }
+  ],
+  "Quest": "05691C:Fallout4.esm",
+  "LastActionIndex": 10,
+  "VNAM": "0x03000000000000000000000000000000",
+  "SetParentQuestStage": {
+    "OnBegin": -1,
+    "OnEnd": 100
+  },
+  "Index": 0
+}

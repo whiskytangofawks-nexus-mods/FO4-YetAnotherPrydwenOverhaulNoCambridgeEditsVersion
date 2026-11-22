@@ -1,0 +1,766 @@
+{
+  "FormKey": "05691C:Fallout4.esm",
+  "VersionControl": 9817,
+  "EditorID": "VFT",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "VFTQuestScript"
+      },
+      {
+        "Name": "bospilotscenemanagerscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BoS_VBirdOnHit_DialogueSubtype",
+            "Object": "178E79:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "PilotAlias",
+            "Object": "05691C:Fallout4.esm",
+            "Alias": 7
+          },
+          {
+            "MutagenObjectType": "ScriptStructListProperty",
+            "Name": "SceneDataSettings",
+            "Structs": [
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ExternalAlias",
+                    "Object": "159BF6:Fallout4.esm",
+                    "Alias": 0
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "LocalAlias",
+                    "Object": "05691C:Fallout4.esm",
+                    "Alias": 7
+                  },
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "stage",
+                    "Data": 40
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ExternalScene",
+                    "Object": "175146:Fallout4.esm"
+                  }
+                ]
+              },
+              {
+                "Members": [
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ExternalAlias",
+                    "Object": "159BF6:Fallout4.esm",
+                    "Alias": 0
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "LocalAlias",
+                    "Object": "05691C:Fallout4.esm",
+                    "Alias": 7
+                  },
+                  {
+                    "MutagenObjectType": "ScriptIntProperty",
+                    "Name": "stage",
+                    "Data": 50
+                  },
+                  {
+                    "MutagenObjectType": "ScriptObjectProperty",
+                    "Name": "ExternalScene",
+                    "Object": "1B4469:Fallout4.esm"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "VertibirdAlias",
+            "Object": "05691C:Fallout4.esm",
+            "Alias": 6
+          }
+        ]
+      },
+      {
+        "Name": "companionvertibirdquestscript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionAlias",
+            "Object": "05691C:Fallout4.esm",
+            "Alias": 8
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionVertibirdEntryType",
+            "Object": "1E48DB:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionVertibirdEntryType_Board",
+            "Object": "1E48DD:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionVertibirdEntryType_Exit",
+            "Object": "1E48DF:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CompanionVertibirdEntryType_SnapIntoPosition",
+            "Object": "1E48DE:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CurrentCompanionFaction",
+            "Object": "023C01:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "DogmeatAlias",
+            "Object": "05691C:Fallout4.esm",
+            "Alias": 9
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "OptionalQuestGlobal",
+            "Object": "22CC12:Fallout4.esm"
+          }
+        ]
+      }
+    ],
+    "Script": {
+      "Name": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+      "Properties": [
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_CompanionVFT",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 8
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_DogmeatVFT",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 9
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_FollowerQuestVBird",
+          "Object": "0289E4:Fallout4.esm",
+          "Alias": 16
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_PilotVFT",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 7
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_PilotVFTRailroad",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 13
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Alias_VertibirdVFT",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 6
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "BoSFastTravelCanUse",
+          "Object": "056920:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "Tutorial",
+          "Object": "160147:Fallout4.esm"
+        },
+        {
+          "MutagenObjectType": "ScriptObjectProperty",
+          "Name": "VertibirdFastTravelScene",
+          "Object": "05A5F9:Fallout4.esm"
+        }
+      ]
+    },
+    "Fragments": [
+      {
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0000_Item_00"
+      },
+      {
+        "Stage": 10,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0010_Item_00"
+      },
+      {
+        "Stage": 20,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0020_Item_00"
+      },
+      {
+        "Stage": 25,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0025_Item_00"
+      },
+      {
+        "Stage": 30,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0030_Item_00"
+      },
+      {
+        "Stage": 40,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0040_Item_00"
+      },
+      {
+        "Stage": 60,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0060_Item_00"
+      },
+      {
+        "Stage": 100,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0100_Item_00"
+      },
+      {
+        "Stage": 355,
+        "Unknown2": 1,
+        "ScriptName": "Fragments:Quests:QF_VertibirdFastTravel_0005691C",
+        "FragmentName": "Fragment_Stage_0355_Item_00"
+      }
+    ],
+    "Aliases": [
+      {
+        "Property": {
+          "Name": "",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 10
+        },
+        "Scripts": [
+          {
+            "Name": "VFTPlayerScript",
+            "Properties": [
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "Alias_CompanionVFT",
+                "Object": "05691C:Fallout4.esm",
+                "Alias": 8
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "Alias_DogmeatVFT",
+                "Object": "05691C:Fallout4.esm",
+                "Alias": 9
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "VFT",
+                "Object": "05691C:Fallout4.esm"
+              },
+              {
+                "MutagenObjectType": "ScriptObjectProperty",
+                "Name": "VertibirdVFT",
+                "Object": "05691C:Fallout4.esm",
+                "Alias": 6
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "Property": {
+          "Name": "",
+          "Object": "05691C:Fallout4.esm",
+          "Alias": 6
+        },
+        "Scripts": [
+          {
+            "Name": "VertibirdPlayerRideable"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Vertibird Fast Travel"
+  },
+  "Data": {
+    "Flags": [
+      "AllowRepeatedStages"
+    ],
+    "Priority": 30,
+    "Type": "Misc"
+  },
+  "Event": "SCPT",
+  "UnusedConditions": [],
+  "Stages": [
+    {
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Debug (Grenade Thrown)"
+        }
+      ]
+    },
+    {
+      "Index": 10,
+      "Flags": [
+        "RunOnStart"
+      ],
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Quest Startup"
+        }
+      ]
+    },
+    {
+      "Index": 20,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Enable Pilot"
+        }
+      ]
+    },
+    {
+      "Index": 25,
+      "Unknown": 116,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Vertibird landed"
+        }
+      ]
+    },
+    {
+      "Index": 30,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Player Boarded"
+        }
+      ]
+    },
+    {
+      "Index": 40,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "In Flight"
+        }
+      ]
+    },
+    {
+      "Index": 50,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Landing"
+        }
+      ]
+    },
+    {
+      "Index": 60,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Landed"
+        }
+      ]
+    },
+    {
+      "Index": 100,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Scene Ends"
+        }
+      ]
+    },
+    {
+      "Index": 355,
+      "LogEntries": [
+        {
+          "Flags": [],
+          "Note": "Quest Shutdown"
+        }
+      ]
+    }
+  ],
+  "Objectives": [
+    {
+      "Index": 10,
+      "Flags": [],
+      "DisplayText": {
+        "TargetLanguage": "English",
+        "Value": "Board the vertibird. If aboard the Prydwen, enter the Command Deck and recycle the landing arm first."
+      },
+      "Targets": [
+        {
+          "AliasID": 6
+        }
+      ]
+    }
+  ],
+  "Aliases": [
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 10,
+      "Name": "PlayerVFT",
+      "Flags": [],
+      "ForcedReference": "000014:Fallout4.esm",
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 1,
+      "Name": "SmokeVFT",
+      "Flags": [],
+      "FindMatchingRefFromEvent": {
+        "FromEvent": "SCPT",
+        "EventData": "12626"
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "ID": 2,
+      "Name": "SmokeLocationVFT",
+      "Flags": [
+        "Optional"
+      ],
+      "FindMatchingRefFromEvent": {
+        "FromEvent": "SCPT",
+        "EventData": "OldLocation"
+      }
+    },
+    {
+      "MutagenObjectType": "QuestLocationAlias",
+      "ID": 5,
+      "Name": "StartLocationVFT",
+      "Flags": [],
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "LocationHasRefType",
+            "ParameterOneRecord": "02271F:Fallout4.esm",
+            "ParameterOneNumber": 141087
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "LocationHasKeyword",
+            "ParameterOneRecord": "249D8D:Fallout4.esm",
+            "ParameterOneNumber": 2399629
+          }
+        },
+        {
+          "MutagenObjectType": "ConditionGlobal",
+          "CompareOperator": "GreaterThanOrEqualTo",
+          "ComparisonValue": "1A0257:Fallout4.esm",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetDistance",
+            "ParameterOneRecord": "000014:Fallout4.esm",
+            "ParameterOneNumber": 20
+          }
+        }
+      ],
+      "ClosestToAlias": 1
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 4,
+      "Name": "StartMarkerVFT",
+      "Flags": [],
+      "Location": {
+        "AliasID": 5,
+        "RefType": "02271F:Fallout4.esm"
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 14,
+      "Name": "VertibirdVFTBoS",
+      "Flags": [
+        "Optional",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 6,
+      "CreateReferenceToObject": {
+        "Object": "05691D:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "PackageData": [
+        "05A5FA:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 15,
+      "Name": "VertibirdVFTMinutemen",
+      "Flags": [
+        "Optional",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 6,
+      "CreateReferenceToObject": {
+        "Object": "1B446C:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "Factions": [
+        "068043:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 16,
+      "Name": "VertibirdVFTRailroad",
+      "Flags": [
+        "Optional",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 6,
+      "CreateReferenceToObject": {
+        "Object": "1B446D:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 2.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "Factions": [
+        "0994F6:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 6,
+      "Name": "VertibirdVFT",
+      "Flags": [
+        "ForcedByAliases",
+        "CreateRefTemp"
+      ],
+      "Keywords": [
+        "231B50:Fallout4.esm"
+      ],
+      "LinkedAliases": [
+        {
+          "Keyword": "1090F5:Fallout4.esm",
+          "AliasID": 1
+        }
+      ],
+      "PackageData": [
+        "05A5FA:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 12,
+      "Name": "PilotVFTBoS",
+      "Flags": [
+        "Optional",
+        "InitiallyDisabled",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 7,
+      "CreateReferenceToObject": {
+        "Object": "10D572:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 11,
+      "Name": "PilotVFTMinutemen",
+      "Flags": [
+        "Optional",
+        "InitiallyDisabled",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 7,
+      "CreateReferenceToObject": {
+        "Object": "1B34DF:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 1.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 13,
+      "Name": "PilotVFTRailroad",
+      "Flags": [
+        "Optional",
+        "InitiallyDisabled",
+        "CreateRefTemp"
+      ],
+      "AliasIDToForceIntoWhenFilled": 7,
+      "CreateReferenceToObject": {
+        "Object": "1B446B:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Conditions": [
+        {
+          "MutagenObjectType": "ConditionFloat",
+          "ComparisonValue": 2.0,
+          "Data": {
+            "MutagenObjectType": "FunctionConditionData",
+            "Function": "GetGlobalValue",
+            "ParameterOneRecord": "1B4465:Fallout4.esm",
+            "ParameterOneNumber": 1786981
+          }
+        }
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 7,
+      "Name": "PilotVFT",
+      "Flags": [
+        "ForcedByAliases",
+        "InitiallyDisabled",
+        "CreateRefTemp"
+      ],
+      "CreateReferenceToObject": {
+        "Object": "10D572:Fallout4.esm",
+        "AliasID": 4
+      },
+      "Keywords": [
+        "0F9B0C:Fallout4.esm"
+      ],
+      "LinkedAliases": [
+        {
+          "Keyword": "0F8FDF:Fallout4.esm",
+          "AliasID": 6
+        }
+      ],
+      "PackageData": [
+        "05A5FC:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 8,
+      "Name": "CompanionVFT",
+      "Flags": [
+        "Optional",
+        "AllowDead",
+        "AllowDisabled",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "0289E4:Fallout4.esm",
+        "AliasID": 0
+      },
+      "VoiceTypes": "Null"
+    },
+    {
+      "MutagenObjectType": "QuestReferenceAlias",
+      "ID": 9,
+      "Name": "DogmeatVFT",
+      "Flags": [
+        "Optional",
+        "AllowDead",
+        "AllowDisabled",
+        "ExternalAliasLinked"
+      ],
+      "External": {
+        "Quest": "0289E4:Fallout4.esm",
+        "AliasID": 5
+      },
+      "Keywords": [
+        "160493:Fallout4.esm"
+      ],
+      "VoiceTypes": "Null"
+    }
+  ],
+  "Unknown": 462
+}
